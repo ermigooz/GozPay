@@ -1,0 +1,166 @@
+/* English Localizations for AirX */
+
+/* Common */
+"done" = "Done";
+"cancel" = "Cancel";
+"ok" = "OK";
+"error" = "Error";
+"loading" = "Loading...";
+"retry" = "Retry";
+"save" = "Save";
+"back" = "Back";
+"continue" = "Continue";
+"yes" = "Yes";
+
+/* Auth */
+"sign_in" = "Sign In";
+"sign_up" = "Sign Up";
+"sign_out" = "Sign Out";
+"welcome_back" = "Welcome back";
+"email" = "Email or phone number";
+"password" = "Password";
+"forgot_password" = "Forgot Password?";
+"create_account" = "Create Account";
+"dont_have_account" = "Don't have an account?";
+"or" = "or";
+"sign_in_with" = "Sign in with %@";
+"step_of" = "Step %d of %d";
+"first_name" = "First Name";
+"last_name" = "Last Name";
+"email_address" = "Email Address";
+"phone_number" = "Phone Number";
+"select_your_country" = "Select Your Country";
+"secure_your_account" = "Secure Your Account";
+"secure_your_account_desc" = "Create a strong password to protect your account";
+"confirm_password" = "Confirm Password";
+"passwords_dont_match" = "Passwords don't match";
+"legal_compliance" = "Legal & Compliance";
+"required_for_compliance" = "Required for regulatory compliance";
+"terms_agreement" = "I agree to the Terms of Service and understand the transfer limits and fees";
+"privacy_agreement" = "I agree to the Privacy Policy and consent to identity verification (KYC)";
+"identity_notice" = "You will need to verify your identity with a valid government ID before making transfers. This is required by international regulations (OFAC, FinCEN, NBE).";
+"sign_up_failed" = "Sign Up Failed";
+"create_account_title" = "Create Account";
+"personal_information" = "Personal Information";
+"personal_information_desc" = "As it appears on your government-issued ID";
+
+/* Home */
+"welcome_back_user" = "Welcome back,";
+"best_rate_today" = "Best Rate Today";
+"send_money_now" = "Send Money Now";
+"quick_actions" = "Quick Actions";
+"send" = "Send";
+"rates" = "Rates";
+"recipients" = "Recipients";
+"history" = "History";
+"recent_transfers" = "Recent Transfers";
+"see_all" = "See All";
+"live" = "LIVE";
+"refer_earn" = "Refer & Earn";
+"referral_promo" = "Invite friends and get $10 for each referral";
+
+/* Transfer */
+"send_money" = "Send Money";
+"you_send" = "You Send";
+"recipient_gets" = "Recipient Gets";
+"transfer_fee" = "Transfer fee";
+"exchange_rate" = "Exchange rate";
+"total_charged" = "Total Charged";
+"confirm_send" = "Confirm & Send";
+"transfer_initiated" = "Transfer Initiated!";
+"reference_number" = "Reference Number";
+"amount" = "Amount";
+"select_bank" = "Select Bank";
+"recipient" = "Recipient";
+"review_send" = "Review & Send";
+"how_much_send" = "How much do you want to send?";
+"choose_recipient_bank" = "Choose the recipient's bank";
+"recipient_details" = "Recipient Details";
+"purpose_of_transfer" = "Purpose of Transfer";
+"daily_limit" = "Daily limit: $10,000";
+"monthly_limit" = "Monthly limit: $50,000";
+"estimated_delivery" = "Estimated delivery: 5-30 minutes";
+"send_another" = "Send Another Transfer";
+
+/* Exchange Rates */
+"exchange_rates" = "Exchange Rates";
+"live_rates" = "Live rates";
+"best_rate" = "BEST RATE";
+"banks" = "Banks";
+"recipient_gets_label" = "Recipient gets";
+
+/* KYC */
+"identity_verification" = "Identity Verification";
+"complete_verification" = "Complete Verification";
+"verify_identity" = "Verify your identity to start sending money";
+"document_type" = "Document Type";
+"passport" = "Passport";
+"national_id" = "National ID Card";
+"driving_license" = "Driving License";
+"select_document_type" = "Select Document Type";
+"scan_front" = "Scan Front Side";
+"scan_back" = "Scan Back Side";
+"take_selfie" = "Take a Selfie";
+"review_documents" = "Review Your Documents";
+"submit_verification" = "Submit Verification";
+"verification_submitted" = "Verification Submitted!";
+"verification_pending" = "We're reviewing your documents. This typically takes 1-2 business days.";
+
+/* Profile */
+"profile" = "Profile";
+"settings" = "Settings";
+"account" = "Account";
+"language" = "Language";
+"security" = "Security";
+"notifications" = "Notifications";
+"about" = "About";
+"support" = "Support";
+"profile_title" = "Profile";
+"powered_by_goozam" = "Powered by Goozam Technologies";
+"sign_out_confirm" = "Are you sure you want to sign out?";
+"member_since" = "Member since %@";
+"transfers" = "Transfers";
+"notifications_on" = "On";
+"payment_methods" = "Payment Methods";
+"two_cards" = "2 cards";
+"transfer_limits" = "Transfer Limits";
+"daily_limit_short" = "$10k/day";
+"country_currency" = "Country & Currency";
+"biometric_login" = "Biometric Login";
+"two_factor_auth" = "Two-Factor Auth";
+"active_sessions" = "Active Sessions";
+"terms_of_service" = "Terms of Service";
+"privacy_policy" = "Privacy Policy";
+"aml_policy" = "AML Policy";
+"regulatory_licenses" = "Regulatory Licenses";
+"ofac_compliance" = "OFAC Compliance";
+"help_center" = "Help Center";
+"chat_support" = "Chat Support";
+"rate_us" = "Rate Us";
+"refer_friend" = "Refer a Friend";
+"verify" = "Verify";
+"change_password" = "Change Password";
+
+/* Onboarding */
+"send_money_home" = "Send Money Home";
+"send_money_home_desc" = "Transfer money to Ethiopia safely and quickly from anywhere in the world";
+"best_exchange_rates" = "Best Exchange Rates";
+"best_exchange_rates_desc" = "Compare rates across all Ethiopian banks in real-time and get the best deal";
+"safe_compliant" = "Safe & Compliant";
+"safe_compliant_desc" = "Fully licensed and regulated. Your money is protected at every step";
+"instant_delivery" = "Instant Delivery";
+"instant_delivery_desc" = "Money arrives in minutes, directly to any Ethiopian bank account";
+"skip" = "Skip";
+"get_started" = "Get Started";
+
+/* Notifications */
+"transfer_updates" = "Transfer Updates";
+"promotions" = "Promotions";
+"security_alerts" = "Security Alerts";
+"rate_alerts" = "Rate Alerts";
+
+/* Compliance */
+"fincen_registered" = "FinCEN Registered";
+"aml_kyc_compliant" = "AML/KYC Compliant";
+"nbe_licensed" = "NBE Licensed";
+"pci_dss" = "PCI DSS";

@@ -1,0 +1,166 @@
+/* Oromo Localizations for AirX */
+
+/* Common */
+"done" = "Xumuri";
+"cancel" = "Haqi";
+"ok" = "Tole";
+"error" = "Dogoggora";
+"loading" = "Fe'amaa jira...";
+"retry" = "Irra deebi'i";
+"save" = "Olkaa'i";
+"back" = "Duubatti";
+"continue" = "Itti fufi";
+"yes" = "Eeyyee";
+
+/* Auth */
+"sign_in" = "Seeni";
+"sign_up" = "Galmaa'i";
+"sign_out" = "Ba'i";
+"welcome_back" = "Baga nagaan dhuftan";
+"email" = "Imeelii yookaan bilbila";
+"password" = "Jecha darbii";
+"forgot_password" = "Jecha darbii irraanfatte?";
+"create_account" = "Akkaawuntii Uumi";
+"dont_have_account" = "Akkaawuntii hin qabduu?";
+"or" = "ykn";
+"sign_in_with" = "%@ waliin seeni";
+"step_of" = "Tarkaanfii %d keessaa %d";
+"first_name" = "Maqaa jalqabaa";
+"last_name" = "Maqaa mootummaa";
+"email_address" = "Teessoo imeelii";
+"phone_number" = "Lakkoofsa bilbilaa";
+"select_your_country" = "Biyya kee filadhu";
+"secure_your_account" = "Akkaawuntii kee eegi";
+"secure_your_account_desc" = "Akkaawuntii kee eeguuf jecha darbii cimaa uumi";
+"confirm_password" = "Jecha darbii mirkaneessi";
+"passwords_dont_match" = "Jechoonni darbii wal hin siman";
+"legal_compliance" = "Seeraa fi walsimsiisummaa";
+"required_for_compliance" = "Walsimsiisummaa seeraaf barbaachisaa";
+"terms_agreement" = "Ani Terms of Service irratti walii galeera; daangaa fi kaffaltii ergaa hubadheera";
+"privacy_agreement" = "Ani Privacy Policy irratti walii galeera; mirkaneessa eenyummaa (KYC)f hayyama kenneera";
+"identity_notice" = "Ergaa gochuu dura eenyummaa kee mootummaa irraa kennameen mirkaneessuu qabda. Kun seerota idil-addunyaa (OFAC, FinCEN, NBE) irraa barbaachisa.";
+"sign_up_failed" = "Galmeen milkaa'uu dadhabe";
+"create_account_title" = "Akkaawuntii Uumi";
+"personal_information" = "Odeeffannoo dhuunfaa";
+"personal_information_desc" = "Akkuma waraqaa mootummaa irratti mul'atutti";
+
+/* Home */
+"welcome_back_user" = "Baga nagaan dhuftan,";
+"best_rate_today" = "Safartuu har'a caaltuu";
+"send_money_now" = "Amma maallaqa ergi";
+"quick_actions" = "Tarkaanfii ariifachiisaa";
+"send" = "Ergi";
+"rates" = "Safartuu";
+"recipients" = "Fudhattota";
+"history" = "Seenaa";
+"recent_transfers" = "Jijjiirraa dhihoo";
+"see_all" = "Hunda ilaali";
+
+/* Transfer */
+"send_money" = "Maallaqa ergi";
+"you_send" = "Ati ergita";
+"recipient_gets" = "Fudhataan ni argata";
+"transfer_fee" = "Kaffaltii ergaa";
+"exchange_rate" = "Safartuu jijjiirraa";
+"total_charged" = "Waliigala kaffalame";
+"confirm_send" = "Mirkaneessi fi ergi";
+"transfer_initiated" = "Ergaan eegale!";
+"reference_number" = "Lakkoofsa wabii";
+"amount" = "Hanga";
+"select_bank" = "Baankii filadhu";
+"recipient" = "Fudhataa";
+"review_send" = "Ilaali fi ergi";
+"how_much_send" = "Hammam erguu barbaadda?";
+"choose_recipient_bank" = "Baankii fudhataa filadhu";
+"recipient_details" = "Bal'ina fudhataa";
+"purpose_of_transfer" = "Kaayyoo ergaa";
+"daily_limit" = "Daangaa guyyaa: $10,000";
+"monthly_limit" = "Daangaa ji'aa: $50,000";
+"estimated_delivery" = "Yeroo geejjibaa tilmaamame: daqiiqaa 5-30";
+"send_another" = "Ergaa biraa ergi";
+
+/* Exchange Rates */
+"exchange_rates" = "Safartuu jijjiirraa";
+"live_rates" = "Safartuu yeroo ammaa";
+"best_rate" = "SAFARTUU CAALTUU";
+"banks" = "Baankota";
+"recipient_gets_label" = "Fudhataan ni argata";
+
+/* KYC */
+"identity_verification" = "Mirkaneessa eenyummaa";
+"complete_verification" = "Mirkaneessa xumuri";
+"verify_identity" = "Eenyummaa kee mirkaneessi ergaa jalqabuuf";
+"document_type" = "Gosa sanadaa";
+"passport" = "Paaspoortii";
+"national_id" = "Kaardii eenyummaa biyyaalessaa";
+"driving_license" = "Hayyama konkolaachisummaa";
+"select_document_type" = "Gosa sanadaa filadhu";
+"scan_front" = "Fuula dura iskaanii godhi";
+"scan_back" = "Fuula duuba iskaanii godhi";
+"take_selfie" = "Selfii kaasi";
+"review_documents" = "Sanadoota kee ilaali";
+"submit_verification" = "Mirkaneessa ergi";
+"verification_submitted" = "Mirkaneessi ergameera!";
+"verification_pending" = "Sanadoota kee qorachaa jirra. Kun yeroo baayyee guyyoota hojii 1-2 fudhata.";
+
+/* Profile */
+"profile" = "Piroofaayilii";
+"settings" = "Qindaa'ina";
+"account" = "Akkaawuntii";
+"language" = "Afaan";
+"security" = "Nageenya";
+"notifications" = "Beeksisoota";
+"about" = "Waa'ee";
+"support" = "Deeggarsa";
+"profile_title" = "Piroofaayilii";
+"powered_by_goozam" = "Goozam Technologies'n kan hojjetame";
+"sign_out_confirm" = "Dhugumaan bahuu barbaaddaa?";
+"member_since" = "%@ irraa miseensa";
+"transfers" = "Ergaawwan";
+"notifications_on" = "Banaa";
+"payment_methods" = "Mala kaffaltii";
+"two_cards" = "kaardii 2";
+"transfer_limits" = "Daangaa ergaa";
+"daily_limit_short" = "$10k/guyyaa";
+"country_currency" = "Biyyaa fi maallaqa";
+"biometric_login" = "Seensa baayomeetrikii";
+"two_factor_auth" = "Mirkaneessa 2FA";
+"active_sessions" = "Turaawwan hojii";
+"terms_of_service" = "Seerota tajaajilaa";
+"privacy_policy" = "Imaammata dhuunfaa";
+"aml_policy" = "Imaammata AML";
+"regulatory_licenses" = "Hayyamoota to'annoo";
+"ofac_compliance" = "Walsimsiisummaa OFAC";
+"help_center" = "Wiirtuu gargaarsaa";
+"chat_support" = "Deeggarsa marii";
+"rate_us" = "Nu madaali";
+"refer_friend" = "Hiriyyaa affeeri";
+"verify" = "Mirkaneessi";
+"change_password" = "Jecha darbii jijjiiri";
+"live" = "KALLATTIIN";
+"refer_earn" = "Afeeri fi argadhu";
+"referral_promo" = "Hiriyoota affeerii; affeerrii hundaaf $10 argadhu";
+
+/* Onboarding */
+"send_money_home" = "Maallaqa gara manaatti ergi";
+"send_money_home_desc" = "Addunyaa bakka kamiyyuu irraa Itoophiyaa keessatti saffisaan fi nageenyaan maallaqa ergi";
+"best_exchange_rates" = "Safartuu jijjiirraa caaltuu";
+"best_exchange_rates_desc" = "Safartuu baankota Itoophiyaa hunda yeroo dhugaa keessatti wal bira qabiitii isa gaarii argadhu";
+"safe_compliant" = "Nageenya fi seera guuta";
+"safe_compliant_desc" = "Guutumaan guutuutti hayyamameera fi to'atama. Maallaqni kee tarkaanfii hunda keessatti eegama";
+"instant_delivery" = "Geessuu battalaa";
+"instant_delivery_desc" = "Maallaqni daqiiqaa keessatti gara akkaawuntii baankii Itoophiyaa kamiyyuu ni gaha";
+"skip" = "Irra darbi";
+"get_started" = "Jalqabi";
+
+/* Notifications */
+"transfer_updates" = "Haaromsa ergaa";
+"promotions" = "Beeksisa daldalaa";
+"security_alerts" = "Akeekkachiisa nageenyaa";
+"rate_alerts" = "Akeekkachiisa safartuu";
+
+/* Compliance */
+"fincen_registered" = "FinCEN keessatti galmaa'e";
+"aml_kyc_compliant" = "AML/KYC waliin walsimu";
+"nbe_licensed" = "NBE irraa hayyama qaba";
+"pci_dss" = "PCI DSS";
