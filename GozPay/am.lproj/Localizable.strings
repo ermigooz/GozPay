@@ -1,7 +1,7 @@
 /* Amharic Localizations for AirX */
 
 /* Common */
-"done" = "ጨርስ";
+"done" = "ተጠናቋል";
 "cancel" = "ሰርዝ";
 "ok" = "እሺ";
 "error" = "ስህተት";
@@ -13,74 +13,74 @@
 "yes" = "አዎ";
 
 /* Auth */
-"sign_in" = "ግባ";
-"sign_up" = "ተመዝገብ";
+"sign_in" = "ይግቡ";
+"sign_up" = "ይመዝገቡ";
 "sign_out" = "ውጣ";
 "welcome_back" = "እንኳን ደህና መጡ";
 "email" = "ኢሜይል ወይም ስልክ ቁጥር";
 "password" = "የይለፍ ቃል";
 "forgot_password" = "የይለፍ ቃል ረሱ?";
-"create_account" = "አካውንት ፍጠር";
+"create_account" = "አካውንት ይፍጠሩ";
 "dont_have_account" = "አካውንት የለዎትም?";
 "or" = "ወይም";
-"sign_in_with" = "በ%@ ግባ";
+"sign_in_with" = "በ%@ ይግቡ";
 "step_of" = "ደረጃ %d ከ %d";
 "first_name" = "የመጀመሪያ ስም";
 "last_name" = "የአባት ስም";
 "email_address" = "የኢሜይል አድራሻ";
 "phone_number" = "ስልክ ቁጥር";
 "select_your_country" = "አገርዎን ይምረጡ";
-"secure_your_account" = "አካውንትዎን ያስጠብቁ";
-"secure_your_account_desc" = "አካውንትዎን ለመጠበቅ ጠንካራ የይለፍ ቃል ይፍጠሩ";
-"confirm_password" = "የይለፍ ቃልን ያረጋግጡ";
-"passwords_dont_match" = "የይለፍ ቃሎቹ አይመሳሰሉም";
-"legal_compliance" = "ሕጋዊ እና ተግባቦት";
-"required_for_compliance" = "ለሕጋዊ ተግባቦት አስፈላጊ ነው";
-"terms_agreement" = "የአገልግሎት ውሎችን እስማማለሁ እና የላክ ገደቦችን እና ክፍያዎችን ተረድቻለሁ";
-"privacy_agreement" = "የግላዊነት ፖሊሲን እስማማለሁ እና ለማንነት ማረጋገጫ (KYC) ፍቃድ ሰጥቻለሁ";
-"identity_notice" = "ማስተላለፍ ከመጀመርዎ በፊት ማንነትዎን በሕጋዊ መታወቂያ ማረጋገጥ ያስፈልጋል። ይህ በአለም አቀፍ ደንቦች (OFAC, FinCEN, NBE) የሚጠየቅ ነው።";
-"sign_up_failed" = "ምዝገባ አልተሳካም";
-"create_account_title" = "አካውንት ፍጠር";
+"secure_your_account" = "አካውንትዎን ይጠብቁ";
+"secure_your_account_desc" = "አካውንትዎን ለመጠበቅ ጠንካራ የይለፍ ቃል ይፍጠሩ።";
+"confirm_password" = "የይለፍ ቃሉን ያረጋግጡ";
+"passwords_dont_match" = "የይለፍ ቃላቱ አይመሳሰሉም";
+"legal_compliance" = "ሕጋዊ ተገዢነት";
+"required_for_compliance" = "ለሕጋዊ አሰራር አስፈላጊ ነው";
+"terms_agreement" = "በአገልግሎት ውሉ እስማማለሁ፤ እንዲሁም የዝውውር ገደቦችን እና ክፍያዎችን ተረድቻለሁ።";
+"privacy_agreement" = "በግላዊነት ፖሊሲው እስማማለሁ፤ እንዲሁም ለማንነት ማረጋገጫ (KYC) ፈቃድ ሰጥቻለሁ።";
+"identity_notice" = "ዝውውር ከመጀመርዎ በፊት ማንነትዎን በሕጋዊ መታወቂያ ማረጋገጥ አለብዎት። ይህ በዓለም አቀፍ ደንቦች (OFAC, FinCEN, NBE) የሚጠየቅ ነው።";
+"sign_up_failed" = "ምዝገባው አልተሳካም";
+"create_account_title" = "አካውንት ይፍጠሩ";
 "personal_information" = "የግል መረጃ";
-"personal_information_desc" = "በመንግስት የተሰጠ መታወቂያዎ ላይ እንደተጻፈው";
+"personal_information_desc" = "በመንግስት መታወቂያዎ ላይ እንደተጠቀሰው";
 
 /* Home */
-"welcome_back_user" = "እንኳን ደህና መጡ,";
+"welcome_back_user" = "እንኳን ደህና መጡ፣";
 "best_rate_today" = "የዛሬ ምርጥ ተመን";
-"send_money_now" = "አሁን ገንዘብ ላክ";
-"quick_actions" = "ፈጣን እርምጃዎች";
+"send_money_now" = "አሁን ገንዘብ ይላኩ";
+"quick_actions" = "ፈጣን ተግባራት";
 "send" = "ላክ";
 "rates" = "ተመኖች";
 "recipients" = "ተቀባዮች";
 "history" = "ታሪክ";
-"recent_transfers" = "የቅርብ ጊዜ ላኮች";
+"recent_transfers" = "የቅርብ ጊዜ ዝውውሮች";
 "see_all" = "ሁሉንም ይመልከቱ";
 "live" = "ቀጥታ";
-"refer_earn" = "ጋብዝ እና አግኝ";
-"referral_promo" = "ጓደኞችን ጋብዝ እና ለእያንዳንዱ ምዝገባ $10 አግኝ";
+"refer_earn" = "ይጋብዙ እና ያግኙ";
+"referral_promo" = "ጓደኞችን ይጋብዙ እና ለእያንዳንዱ ምዝገባ $10 ያግኙ";
 
 /* Transfer */
-"send_money" = "ገንዘብ ላክ";
-"you_send" = "የምትልኩት";
+"send_money" = "ገንዘብ ይላኩ";
+"you_send" = "እርስዎ የሚልኩት";
 "recipient_gets" = "ተቀባዩ የሚቀበለው";
-"transfer_fee" = "የላክ ክፍያ";
+"transfer_fee" = "የዝውውር ክፍያ";
 "exchange_rate" = "የምንዛሬ ተመን";
-"total_charged" = "ጠቅላላ የተከፈለ";
+"total_charged" = "ጠቅላላ ክፍያ";
 "confirm_send" = "አረጋግጥ እና ላክ";
-"transfer_initiated" = "ላክ ተጀምሯል!";
-"reference_number" = "ማጣቀሻ ቁጥር";
+"transfer_initiated" = "ዝውውሩ ተጀምሯል!";
+"reference_number" = "የማጣቀሻ ቁጥር";
 "amount" = "መጠን";
 "select_bank" = "ባንክ ይምረጡ";
 "recipient" = "ተቀባይ";
-"review_send" = "አረጋግጥ እና ላክ";
+"review_send" = "ያረጋግጡ እና ይላኩ";
 "how_much_send" = "ስንት መላክ ይፈልጋሉ?";
 "choose_recipient_bank" = "የተቀባዩን ባንክ ይምረጡ";
-"recipient_details" = "የተቀባዩ ዝርዝር";
-"purpose_of_transfer" = "የላክ ዓላማ";
-"daily_limit" = "የቀን ገደብ: $10,000";
-"monthly_limit" = "የወር ገደብ: $50,000";
-"estimated_delivery" = "የሚገመተው የመድረሻ ጊዜ: 5-30 ደቂቃ";
-"send_another" = "ሌላ ላክ ላክ";
+"recipient_details" = "የተቀባዩ ዝርዝር መረጃ";
+"purpose_of_transfer" = "የዝውውሩ ዓላማ";
+"daily_limit" = "የቀን ገደብ፦ $10,000";
+"monthly_limit" = "የወር ገደብ፦ $50,000";
+"estimated_delivery" = "የሚደርስበት ጊዜ፦ ከ5-30 ደቂቃ";
+"send_another" = "ሌላ ዝውውር ይላኩ";
 
 /* Exchange Rates */
 "exchange_rates" = "የምንዛሬ ተመኖች";
@@ -91,20 +91,20 @@
 
 /* KYC */
 "identity_verification" = "የማንነት ማረጋገጫ";
-"complete_verification" = "ማረጋገጫን አጠናቅቅ";
+"complete_verification" = "ማረጋገጫውን ያጠናቅቁ";
 "verify_identity" = "ገንዘብ ለመላክ ማንነትዎን ያረጋግጡ";
-"document_type" = "የሰነድ አይነት";
+"document_type" = "የሰነድ ዓይነት";
 "passport" = "ፓስፖርት";
 "national_id" = "ብሔራዊ መታወቂያ";
-"driving_license" = "የመንጃ ፍቃድ";
-"select_document_type" = "የሰነድ አይነት ይምረጡ";
-"scan_front" = "የፊት ገጽ ያስካኑ";
-"scan_back" = "የኋላ ገጽ ያስካኑ";
-"take_selfie" = "ሴልፊ አንሳ";
-"review_documents" = "ሰነዶችዎን ይመልከቱ";
-"submit_verification" = "ማረጋገጫ አስገባ";
-"verification_submitted" = "ማረጋገጫ ተልኳል!";
-"verification_pending" = "ሰነዶችዎን እየገመገምን ነው። ይህ በተለምዶ 1-2 የስራ ቀናት ይወስዳል።";
+"driving_license" = "የመንጃ ፈቃድ";
+"select_document_type" = "የሰነድ ዓይነት ይምረጡ";
+"scan_front" = "የፊት ገጹን ይቅረጹ (Scan)";
+"scan_back" = "የጀርባ ገጹን ይቅረጹ (Scan)";
+"take_selfie" = "ፎቶ (Selfie) ይነሱ";
+"review_documents" = "ሰነዶችዎን ይከልሱ";
+"submit_verification" = "ማረጋገጫውን ይላኩ";
+"verification_submitted" = "ማረጋገጫው ተልኳል!";
+"verification_pending" = "ሰነዶችዎን እየገመገምን ነው። ይህ አብዛኛውን ጊዜ ከ1-2 የሥራ ቀናት ይወስዳል።";
 
 /* Profile */
 "profile" = "መገለጫ";
@@ -114,16 +114,16 @@
 "language" = "ቋንቋ";
 "security" = "ደህንነት";
 "notifications" = "ማሳወቂያዎች";
-"about" = "ስለ";
+"about" = "ስለ እኛ";
 "support" = "ድጋፍ";
-"powered_by_goozam" = "በ Goozam Technologies የተጎለበተ";
-"sign_out_confirm" = "እርግጠኛ ነዎት መውጣት እንደሚፈልጉ?";
+"powered_by_goozam" = "በ Goozam Technologies የቀረበ";
+"sign_out_confirm" = "እርግጠኛ ነዎት መውጣት ይፈልጋሉ?";
 "member_since" = "ከ %@ ጀምሮ አባል";
-"transfers" = "ላኮች";
+"transfers" = "ዝውውሮች";
 "notifications_on" = "በርቷል";
 "payment_methods" = "የክፍያ ዘዴዎች";
 "two_cards" = "2 ካርዶች";
-"transfer_limits" = "የላክ ገደቦች";
+"transfer_limits" = "የዝውውር ገደቦች";
 "daily_limit_short" = "$10k/ቀን";
 "country_currency" = "አገር እና ምንዛሬ";
 "biometric_login" = "ባዮሜትሪክ መግቢያ";
@@ -132,35 +132,287 @@
 "terms_of_service" = "የአገልግሎት ውሎች";
 "privacy_policy" = "የግላዊነት ፖሊሲ";
 "aml_policy" = "የAML ፖሊሲ";
-"regulatory_licenses" = "የቁጥጥር ፍቃዶች";
-"ofac_compliance" = "የOFAC ተግባቦት";
+"regulatory_licenses" = "የቁጥጥር ፈቃዶች";
+"ofac_compliance" = "የOFAC ተገዢነት";
 "help_center" = "የእርዳታ ማዕከል";
-"chat_support" = "የውይይት ድጋፍ";
-"rate_us" = "ደረጃ ስጡን";
-"refer_friend" = "ጓደኛን ጋብዝ";
+"chat_support" = "የጽሁፍ ድጋፍ";
+"rate_us" = "ደረጃ ይስጡን";
+"refer_friend" = "ጓደኛን ይጋብዙ";
 "verify" = "አረጋግጥ";
-"change_password" = "የይለፍ ቃል ቀይር";
+"change_password" = "የይለፍ ቃል ይቀይሩ";
 
 /* Onboarding */
-"send_money_home" = "ወደ ቤት ገንዘብ ላክ";
-"send_money_home_desc" = "ከየትኛውም የዓለም ክፍል ወደ ኢትዮጵያ በፍጥነት እና በደህንነት ገንዘብ ያስተላልፉ";
+"send_money_home" = "ወደ ቤት ገንዘብ ይላኩ";
+"send_money_home_desc" = "ከየትኛውም የዓለም ክፍል ወደ ኢትዮጵያ በፍጥነት እና በደህንነት ገንዘብ ያስተላልፉ።";
 "best_exchange_rates" = "ምርጥ የምንዛሬ ተመኖች";
-"best_exchange_rates_desc" = "በሁሉም የኢትዮጵያ ባንኮች ያሉ ተመኖችን በቀጥታ ያነፃፀሩ እና ምርጡን ያግኙ";
+"best_exchange_rates_desc" = "በሁሉም የኢትዮጵያ ባንኮች ያሉ ተመኖችን በቀጥታ ያነፃፅሩ እና ምርጡን ያግኙ።";
 "safe_compliant" = "ደህንነቱ የተጠበቀ እና ሕጋዊ";
-"safe_compliant_desc" = "ሙሉ ፍቃድ ያለው እና በቁጥጥር ስር ያለ። ገንዘብዎ በእያንዳንዱ ደረጃ የተጠበቀ ነው";
-"instant_delivery" = "ፈጣን መድረስ";
-"instant_delivery_desc" = "ገንዘቡ በደቂቃዎች ውስጥ ወደ ማንኛውም የኢትዮጵያ የባንክ አካውንት ይደርሳል";
+"safe_compliant_desc" = "ሙሉ ፈቃድ ያለው እና በቁጥጥር ስር ያለ። ገንዘብዎ በእያንዳንዱ ደረጃ የተጠበቀ ነው።";
+"instant_delivery" = "ፈጣን መድረሻ";
+"instant_delivery_desc" = "ገንዘቡ በደቂቃዎች ውስጥ ወደ ማንኛውም የኢትዮጵያ የባንክ አካውንት ይደርሳል።";
 "skip" = "ዝለል";
-"get_started" = "ጀምር";
+"get_started" = "ይጀምሩ";
 
 /* Notifications */
-"transfer_updates" = "የላክ ማሻሻያዎች";
+"transfer_updates" = "የዝውውር ማሻሻያዎች";
 "promotions" = "ማስታወቂያዎች";
 "security_alerts" = "የደህንነት ማስጠንቀቂያዎች";
 "rate_alerts" = "የተመን ማስጠንቀቂያዎች";
 
 /* Compliance */
 "fincen_registered" = "በ FinCEN የተመዘገበ";
-"aml_kyc_compliant" = "AML/KYC ተግባቦት ያለው";
-"nbe_licensed" = "በ NBE ፍቃድ ያለው";
+"aml_kyc_compliant" = "የAML/KYC ተገዢነት ያለው";
+"nbe_licensed" = "በ NBE ፈቃድ ያለው";
 "pci_dss" = "PCI DSS";
+
+/* ======================== */
+/* TAB BAR                  */
+/* ======================== */
+"tab_home" = "መነሻ";
+"tab_rates" = "ተመኖች";
+"tab_send" = "ይላኩ";
+"tab_history" = "ታሪክ";
+"tab_profile" = "መገለጫ";
+
+/* ======================== */
+/* SIGN IN                  */
+/* ======================== */
+"continue_managing" = "ዝውውሮችዎን ማስተዳደር ይቀጥሉ";
+"sign_in_failed" = "መግቢያው አልተሳካም";
+"quick_secure_access" = "ፈጣን እና አስተማማኝ";
+"sign_in_with_biometric" = "በ%@ ይግቡ";
+"email_placeholder" = "ኢሜይል";
+"password_placeholder" = "የይለፍ ቃል";
+
+/* Forgot Password */
+"reset_password" = "የይለፍ ቃል ዳግም ያስጀምሩ";
+"check_your_email" = "ኢሜይልዎን ይፈትሹ";
+"reset_instructions_sent" = "የይለፍ ቃል ዳግም ማስጀመሪያ መመሪያዎችን ወደ ኢሜይልዎ ልከናል።";
+"reset_instructions_prompt" = "ኢሜይል አድራሻዎን ያስገቡ፤ የይለፍ ቃል ዳግም ማስጀመሪያ መመሪያ እንልክልዎታለን።";
+"email_address_placeholder" = "የኢሜይል አድራሻ";
+"send_reset_link" = "የማስጀመሪያ ሊንክ ላክ";
+
+/* ======================== */
+/* SIGN UP                  */
+/* ======================== */
+"as_on_government_id" = "በመንግስት መታወቂያዎ ላይ እንደተጠቀሰው";
+"search_countries" = "አገሮችን ይፈልጉ";
+"select_country" = "አገር ይምረጡ";
+"encryption_256" = "በ256-ቢት AES የተመሰጠረ";
+"biometric_supported" = "የባዮሜትሪክ ማረጋገጫ ይደገፋል";
+"two_factor_available" = "ባለሁለት-ደረጃ ማረጋገጫ ይገኛል";
+"password_very_weak" = "በጣም ደካማ";
+"password_weak" = "ደካማ";
+"password_fair" = "መካከለኛ";
+"password_strong" = "ጠንካራ";
+"password_very_strong" = "በጣም ጠንካራ";
+"msb_subtitle" = "የገንዘብ አገልግሎት ድርጅት (MSB)";
+"aml_subtitle" = "ከገንዘብ ማጭበርበር የጸዳ (AML)";
+"nbe_subtitle" = "በኢትዮጵያ ብሔራዊ ባንክ (NBE) የተፈቀደ";
+"pci_subtitle" = "የክፍያ ካርድ ኢንዱስትሪ (PCI) ተገዢ";
+
+/* ======================== */
+/* OTP VERIFICATION         */
+/* ======================== */
+"verify_your_email" = "ኢሜይልዎን ያረጋግጡ";
+"verify_your_phone" = "ስልክዎን ያረጋግጡ";
+"otp_sent_to" = "የ6-አሃዝ ኮድ ልከናል ወደ፦";
+"didnt_receive_code" = "ኮዱ አልደረሰዎትም?";
+"resend_in" = "በ %d ሰከንድ ውስጥ እንደገና ይላኩ";
+"resend" = "እንደገና ላክ";
+
+/* ======================== */
+/* APP LOCK / PIN           */
+/* ======================== */
+"create_pin" = "ፒን (PIN) ይፍጠሩ";
+"confirm_pin" = "ፒንዎን ያረጋግጡ";
+"welcome_back_lock" = "እንኳን ደህና መጡ";
+"create_pin_desc" = "አካውንትዎን ለመጠበቅ የ6-አሃዝ ፒን ይፍጠሩ።";
+"confirm_pin_desc" = "የ6-አሃዝ ፒንዎን እንደገና ያስገቡ።";
+"enter_pin_desc" = "ለመቀጠል ፒንዎን ያስገቡ።";
+"incorrect_pin" = "ፒኑ ትክክል አይደለም። እባክዎ እንደገና ይሞክሩ።";
+"pins_dont_match" = "ፒኖቹ አይመሳሰሉም። እባክዎ እንደገና ይሞክሩ።";
+
+/* ======================== */
+/* ONBOARDING (full text)   */
+/* ======================== */
+"onboarding_title_1" = "ገንዘብ ወደ ቤት\nይላኩ";
+"onboarding_desc_1" = "ከየትኛውም የዓለም ክፍል ወደ ኢትዮጵያ ገንዘብ ያስተላልፉ። ፈጣን፣ አስተማማኝ እና በምርጥ ተመን።";
+"onboarding_title_2" = "ምርጥ የምንዛሬ\nተመኖች በቀጥታ";
+"onboarding_desc_2" = "ከሁሉም ዋና ዋና የኢትዮጵያ ባንኮች የቀጥታ ተመኖችን ያነፃፅሩ። ለዝውውርዎ ምርጡን ተመን ይምረጡ።";
+"onboarding_title_3" = "አስተማማኝ\nእና ሕጋዊ";
+"onboarding_desc_3" = "ሙሉ ፈቃድ ያለው እና በቁጥጥር ስር ያለ። ዝውውሮችዎ በባንክ ደረጃ ደህንነት እና ሙሉ ተገዢነት የተጠበቁ ናቸው።";
+"onboarding_title_4" = "ፈጣን\nመድረሻ";
+"onboarding_desc_4" = "ተቀባዮች ገንዘቡን በደቂቃዎች ውስጥ በቀጥታ ወደ ባንክ አካውንታቸው ይቀበላሉ። ሁሉንም ዝውውር በቀጥታ ይከታተሉ።";
+
+/* ======================== */
+/* HOME                     */
+/* ======================== */
+"quick_actions_header" = "ፈጣን ተግባራት";
+"recent_transfers_header" = "የቅርብ ጊዜ ዝውውሮች";
+
+/* ======================== */
+/* SEND MONEY               */
+/* ======================== */
+"you_send_header" = "እርስዎ የሚልኩት";
+"recipient_gets_header" = "ተቀባዩ የሚቀበለው";
+"total_you_pay" = "ጠቅላላ የሚከፍሉት";
+"select_deposit_bank" = "ገንዘቡ የሚላክበትን ባንክ ይምረጡ";
+"enter_recipient_info" = "የተቀባዩን የባንክ አካውንት መረጃ ያስገቡ";
+"required_by_regulations" = "በዓለም አቀፍ ደንቦች የሚጠየቅ";
+"recipient_full_name" = "የተቀባዩ ሙሉ ስም";
+"bank_account_number" = "የባንክ አካውንት ቁጥር";
+"phone_optional" = "ስልክ ቁጥር (አማራጭ)";
+"compliance_limits" = "የቀን $10,000 • የወር $50,000";
+"fincen_nbe_regulated" = "በFinCEN እና NBE ቁጥጥር ስር ያለ";
+"transfer_compliance_notice" = "ይህ ዝውውር በFinCEN እና NBE ደንቦች መሠረት ለAML/CFT ተገዢነት ይከታተላል። የOFAC ማጣሪያ ተተግብሯል።";
+"view_receipt" = "ደረሰኝ ይመልከቱ";
+"transfer_failed" = "ዝውውሩ አልተሳካም";
+"best_badge" = "ምርጥ";
+"rate_prefix" = "ተመን፦";
+
+/* ======================== */
+/* EXCHANGE RATES           */
+/* ======================== */
+"sort_best_rate" = "ምርጥ ተመን";
+"sort_az" = "ሀ-ፐ";
+"just_now" = "አሁን";
+"minutes_ago" = "ከ%d ደቂቃ በፊት";
+"hours_ago" = "ከ%d ሰዓት በፊት";
+"demo_rates" = "የማሳያ ተመኖች";
+"updated" = "ተዘምኗል፦ %@";
+
+/* ======================== */
+/* TRANSACTION HISTORY      */
+/* ======================== */
+"transaction_history" = "የዝውውር ታሪክ";
+"this_month" = "በዚህ ወር";
+"total_sent" = "ጠቅላላ የተላከ";
+"filter_all" = "ሁሉም";
+"filter_completed" = "የተጠናቀቁ";
+"filter_processing" = "በሂደት ላይ";
+"filter_failed" = "ያልተሳኩ";
+"no_transactions" = "ምንም ዝውውር አልተገኘም";
+"transfers_appear_here" = "ዝውውሮችዎ እዚህ ይታያሉ";
+
+/* Transaction Detail */
+"amount_sent" = "የተላከ መጠን";
+"recipient_receives" = "ተቀባዩ የሚቀበለው";
+"bank_label" = "ባንክ";
+"account_label" = "አካውንት";
+"fee_label" = "ክፍያ";
+"total_charged_label" = "ጠቅላላ ክፍያ";
+"purpose_label" = "ዓላማ";
+"date_label" = "ቀን";
+
+/* ======================== */
+/* TRANSFER RECEIPT         */
+/* ======================== */
+"receipt" = "ደረሰኝ";
+"transfer_receipt" = "የዝውውር ደረሰኝ";
+"share_receipt" = "ደረሰኝ ያጋሩ";
+"save_as_image" = "እንደ ምስል ያስቀምጡ";
+"thank_you_airx" = "AirXን ስለተጠቀሙ እናመሰግናለን";
+"reference_label" = "ማጣቀሻ";
+"recipient_label" = "ተቀባይ";
+"support_email" = "support@airx.app";
+
+/* ======================== */
+/* KYC VERIFICATION         */
+/* ======================== */
+"choose_document_desc" = "ለማረጋገጫ ሕጋዊ መታወቂያ ይምረጡ";
+"scan_front_side" = "የፊት ገጹን ይቅረጹ (Scan)";
+"scan_back_side" = "የጀርባ ገጹን ይቅረጹ (Scan)";
+"selfie_desc" = "ፊትዎ ከሰነድዎ ጋር መመሳሰሉን ማረጋገጥ አለብን።";
+"review_docs_desc" = "ሁሉም ምስሎች ግልጽ እና ሊነበቡ የሚችሉ መሆናቸውን ያረጋግጡ።";
+"gallery" = "ጋለሪ";
+"camera" = "ካሜራ";
+"take_selfie_btn" = "ፎቶ ይነሱ";
+"front_back_required" = "የፊት እና የጀርባ ገጽ ያስፈልጋል";
+"front_only" = "የፊት ገጽ ብቻ";
+"good_photo_tips" = "ለጥሩ ፎቶ ምክሮች፦";
+"tip_flat_surface" = "ሰነዱን በጠፍጣፋ እና ጨለማ ወለል ላይ ያስቀምጡ";
+"tip_corners_visible" = "አራቱም ማዕዘኖች እንዲታዩ ያድርጉ";
+"tip_no_glare" = "ነጸብራቅ እና ጥላ ያስወግዱ";
+"tip_text_readable" = "ጽሑፉ በግልጽ ሊነበብ እንደሚችል ያረጋግጡ";
+"tip_face_camera" = "ፊትዎን ቀጥታ ወደ ካሜራ ያዙሩ";
+"tip_good_lighting" = "ፊትዎ ላይ በቂ ብርሃን መኖሩን ያረጋግጡ";
+"tip_remove_glasses" = "የፀሐይ መነጽር ወይም ኮፍያ ያውልቁ";
+"tip_neutral_expression" = "ተፈጥሯዊ የፊት ገጽታ ይያዙ";
+"status_pending_review" = "ሁኔታ፦ በግምገማ ላይ";
+"verification_notify" = "ሰነዶችዎን እየገመገምን ነው። ይህ ከ1-2 የሥራ ቀናት ይወስዳል። ሲጠናቀቅ እናሳውቅዎታለን።";
+"tap_to_capture" = "ለመቅረጽ ይንኩ";
+"not_captured" = "አልተቀረጸም";
+"kyc_compliance_notice" = "ማንነትዎ በFinCEN፣ OFAC እና AML/KYC ደንቦች መሠረት በደህንነት ይረጋገጣል። ሰነዶችዎ በምስጢር ተጠብቀዋል።";
+
+/* ======================== */
+/* RECIPIENTS               */
+/* ======================== */
+"favorites" = "ተወዳጆች";
+"add_new" = "አዲስ ይጨምሩ";
+"all_recipients" = "ሁሉም ተቀባዮች";
+"no_recipients" = "ገና ተቀባዮች አልተጨመሩም";
+"no_recipients_desc" = "ገንዘብ መላክ ለመጀመር የመጀመሪያ ተቀባይዎን ይጨምሩ።";
+"add_recipient" = "ተቀባይ ይጨምሩ";
+"edit_recipient" = "ተቀባይ ያርትዑ";
+"no_results" = "ምንም ውጤት አልተገኘም";
+"account_number" = "የአካውንት ቁጥር";
+"phone_optional_short" = "ስልክ (አማራጭ)";
+"search_recipients" = "ተቀባዮችን ይፈልጉ...";
+"edit" = "አርትዕ";
+"delete" = "ሰርዝ";
+"add_to_favorites" = "ወደ ተወዳጆች ጨምር";
+"remove_from_favorites" = "ከተወዳጆች አስወግድ";
+
+/* ======================== */
+/* PROFILE EXTRAS           */
+/* ======================== */
+"not_verified" = "አልተረጋገጠም";
+"verified" = "ተረጋግጧል";
+"enable_2fa" = "ባለሁለት-ደረጃ ማረጋገጫን አንቃ";
+"sms_method" = "በኤስኤምኤስ (SMS)";
+"email_method" = "በኢሜይል";
+"authenticator_method" = "በማረጋገጫ መተግበሪያ";
+"current_password" = "የአሁኑ የይለፍ ቃል";
+"new_password" = "አዲስ የይለፍ ቃል";
+"update_password" = "የይለፍ ቃል ያዘምኑ";
+"weekly_report" = "ሳምንታዊ ሪፖርት";
+"add_payment_method" = "የክፍያ ዘዴ ይጨምሩ";
+"per_transaction" = "በአንድ ዝውውር";
+"weekly_limit" = "ሳምንታዊ ገደብ";
+"upgrade_notice" = "ገደቦችን ለማሳደግ ማንነትዎን ያረጋግጡ።";
+"sign_out_all" = "ከሌሎች መሳሪያዎች ሁሉ ውጣ";
+"share_invite" = "የግብዣ ሊንክ ያጋሩ";
+"invited" = "የተጋበዙ";
+"joined" = "የተቀላቀሉ";
+"earned" = "ያገኙት";
+"sending_from" = "የሚልኩበት";
+"sending_to" = "የሚልኩለት";
+"your_country" = "የእርስዎ አገር";
+"receive_country" = "ተቀባይ አገር";
+"locked_destination" = "በአሁኑ ጊዜ ኢትዮጵያ ብቸኛ መድረሻ ናት።";
+"save_changes" = "ለውጦችን ያስቀምጡ";
+
+/* ======================== */
+/* TRANSFER PURPOSE         */
+/* ======================== */
+"purpose_family" = "የቤተሰብ ድጋፍ";
+"purpose_education" = "ትምህርት";
+"purpose_medical" = "የሕክምና ወጪ";
+"purpose_business" = "የንግድ ክፍያ";
+"purpose_investment" = "ኢንቨስትመንት";
+"purpose_gift" = "ስጦታ / ልገሳ";
+"purpose_other" = "ሌላ";
+
+/* ======================== */
+/* TRANSACTION STATUS       */
+/* ======================== */
+"status_initiated" = "ተጀምሯል";
+"status_under_review" = "በግምገማ ላይ";
+"status_processing" = "በሂደት ላይ";
+"status_payout_initiated" = "ክፍያ ተጀምሯል";
+"status_completed" = "ተጠናቋል";
+"status_failed" = "አልተሳካም";
+"status_cancelled" = "ተሰርዟል";
+"status_refunded" = "ተመላሽ ተደርጓል";
+"status_on_hold" = "ለጊዜው ታግዷል";

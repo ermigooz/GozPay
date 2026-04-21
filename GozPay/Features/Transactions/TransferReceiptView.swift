@@ -13,6 +13,10 @@ import UIKit
 struct TransferReceiptView: View {
     let transaction: Transaction
     @Environment(\.dismiss) private var dismiss
+    
+    private var sendCurrencySymbol: String {
+        SendingCountry.supportedCountries.first(where: { $0.currencyCode == transaction.sendCurrency })?.currencySymbol ?? "$"
+    }
     @State private var showShareSheet = false
     #if os(iOS)
     @State private var receiptImage: UIImage?
@@ -128,7 +132,7 @@ struct TransferReceiptView: View {
             
             // Amount section
             VStack(spacing: 8) {
-                Text("$\(String(format: "%.2f", transaction.sendAmount))")
+                Text("\(sendCurrencySymbol)\(String(format: "%.2f", transaction.sendAmount))")
                     .font(.system(size: 36, weight: .bold, design: .monospaced))
                     .foregroundColor(GozColors.dark)
                 
@@ -152,9 +156,9 @@ struct TransferReceiptView: View {
                 ReceiptRow(label: "Recipient", value: transaction.recipientName)
                 ReceiptRow(label: "Bank", value: transaction.recipientBank)
                 ReceiptRow(label: "Account", value: maskAccount(transaction.recipientAccount))
-                ReceiptRow(label: "Exchange Rate", value: "1 USD = \(String(format: "%.2f", transaction.exchangeRate)) ETB")
-                ReceiptRow(label: "Fee", value: "$\(String(format: "%.2f", transaction.fee))")
-                ReceiptRow(label: "Total Charged", value: "$\(String(format: "%.2f", transaction.totalAmount))", isBold: true)
+                ReceiptRow(label: "Exchange Rate", value: "1 \(transaction.sendCurrency) = \(String(format: "%.2f", transaction.exchangeRate)) ETB")
+                ReceiptRow(label: "Fee", value: "\(sendCurrencySymbol)\(String(format: "%.2f", transaction.fee))")
+                ReceiptRow(label: "Total Charged", value: "\(sendCurrencySymbol)\(String(format: "%.2f", transaction.totalAmount))", isBold: true)
                 ReceiptRow(label: "Purpose", value: transaction.purpose.displayName)
                 ReceiptRow(label: "Date", value: formatDate(transaction.createdAt))
             }

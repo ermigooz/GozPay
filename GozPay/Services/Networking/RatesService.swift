@@ -90,6 +90,7 @@ class RatesService {
     private let session: URLSession
     private let decoder: JSONDecoder
     private var cacheExpiry: Date = .distantPast
+    private var cachedCurrency: String = ""
     private let cacheInterval: TimeInterval = 300 // 5 min cache (APIs update daily)
     
     // Free API endpoints (no key required)
@@ -107,8 +108,8 @@ class RatesService {
     // MARK: - Fetch Live Rates
     
     func fetchRates(baseCurrency: String = "USD", forceRefresh: Bool = false) async {
-        // Return cached data if still valid
-        if !forceRefresh && Date() < cacheExpiry && !rates.isEmpty && dataSource == .live {
+        // Return cached data if still valid and for the same currency
+        if !forceRefresh && Date() < cacheExpiry && !rates.isEmpty && dataSource == .live && cachedCurrency == baseCurrency {
             return
         }
         
@@ -124,6 +125,7 @@ class RatesService {
             rates = computeBankRates(midRate: midRate)
             lastUpdated = Date()
             dataSource = .live
+            cachedCurrency = baseCurrency
             cacheExpiry = Date().addingTimeInterval(cacheInterval)
             error = nil
             return
@@ -135,6 +137,7 @@ class RatesService {
             rates = computeBankRates(midRate: midRate)
             lastUpdated = Date()
             dataSource = .live
+            cachedCurrency = baseCurrency
             cacheExpiry = Date().addingTimeInterval(cacheInterval)
             error = nil
             return
@@ -147,6 +150,7 @@ class RatesService {
                 rates = backendBanks
                 lastUpdated = Date()
                 dataSource = .cached
+                cachedCurrency = baseCurrency
                 cacheExpiry = Date().addingTimeInterval(cacheInterval)
                 error = nil
                 return

@@ -9,6 +9,7 @@ import SwiftUI
 
 struct ProfileView: View {
     @Environment(LocalizationManager.self) private var localizationManager
+    @Environment(AppStateManager.self) private var appState
     let user: GozUser?
     var onSignOut: () -> Void
     var onTabSwitch: ((TabItem) -> Void)?
@@ -337,7 +338,7 @@ struct ProfileView: View {
     private var accountSection: some View {
         LightProfileSection(title: L10n.account.uppercased()) {
             LightMenuItem(icon: "person.fill", label: L10n.personalInformation, color: GozColors.primaryPurple, detail: resolvedUser.fullName) { showPersonalInfo = true }
-            LightMenuItem(icon: "globe", label: L10n.countryCurrency, color: GozColors.info, detail: "USD") { showCountryCurrency = true }
+            LightMenuItem(icon: "globe", label: L10n.countryCurrency, color: GozColors.info, detail: appState.selectedCurrencyCode) { showCountryCurrency = true }
             LightMenuItem(
                 icon: "character.bubble.fill",
                 label: L10n.language,
@@ -669,6 +670,7 @@ struct ProfileFormField: View {
 struct CountryCurrencySheet: View {
     let user: GozUser?
     @Environment(\.dismiss) private var dismiss
+    @Environment(AppStateManager.self) private var appState
     @State private var selectedCountry: String = "US"
     @State private var searchText: String = ""
     
@@ -772,7 +774,10 @@ struct CountryCurrencySheet: View {
                 }
             }
             .onAppear {
-                selectedCountry = user?.country ?? "US"
+                selectedCountry = appState.selectedCountryCode
+            }
+            .onDisappear {
+                appState.selectedCountryCode = selectedCountry
             }
         }
     }
@@ -2013,4 +2018,5 @@ struct ReferFriendSheet: View {
 #Preview {
     ProfileView(user: AppStateManager.demoUser, onSignOut: {})
         .environment(LocalizationManager())
+        .environment(AppStateManager())
 }

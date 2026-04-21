@@ -164,3 +164,231 @@
 "aml_kyc_compliant" = "AML/KYC Compliant";
 "nbe_licensed" = "NBE Licensed";
 "pci_dss" = "PCI DSS";
+
+/* ======================== */
+/* TAB BAR                  */
+/* ======================== */
+"tab_home" = "Home";
+"tab_rates" = "Rates";
+"tab_send" = "Send";
+"tab_history" = "History";
+"tab_profile" = "Profile";
+
+/* ======================== */
+/* SIGN IN                  */
+/* ======================== */
+"continue_managing" = "Continue managing your transfers";
+"sign_in_failed" = "Sign In Failed";
+"quick_secure_access" = "Quick & secure access";
+"sign_in_with_biometric" = "Sign in with %@";
+"email_placeholder" = "Email";
+"password_placeholder" = "Password";
+
+/* Forgot Password */
+"reset_password" = "Reset Password";
+"check_your_email" = "Check Your Email";
+"reset_instructions_sent" = "We've sent password reset instructions to your email address.";
+"reset_instructions_prompt" = "Enter your email address and we'll send you instructions to reset your password.";
+"email_address_placeholder" = "Email address";
+"send_reset_link" = "Send Reset Link";
+
+/* ======================== */
+/* SIGN UP                  */
+/* ======================== */
+"as_on_government_id" = "As it appears on your government-issued ID";
+"search_countries" = "Search countries";
+"select_country" = "Select Country";
+"encryption_256" = "256-bit AES encryption";
+"biometric_supported" = "Biometric authentication supported";
+"two_factor_available" = "Two-factor authentication available";
+"password_very_weak" = "Very Weak";
+"password_weak" = "Weak";
+"password_fair" = "Fair";
+"password_strong" = "Strong";
+"password_very_strong" = "Very Strong";
+"msb_subtitle" = "Money Services Business (MSB)";
+"aml_subtitle" = "Anti-Money Laundering verified";
+"nbe_subtitle" = "National Bank of Ethiopia authorized";
+"pci_subtitle" = "Payment Card Industry compliant";
+
+/* ======================== */
+/* OTP VERIFICATION         */
+/* ======================== */
+"verify_your_email" = "Verify Your Email";
+"verify_your_phone" = "Verify Your Phone";
+"otp_sent_to" = "We sent a 6-digit code to";
+"didnt_receive_code" = "Didn't receive the code?";
+"resend_in" = "Resend in %ds";
+"resend" = "Resend";
+
+/* ======================== */
+/* APP LOCK / PIN           */
+/* ======================== */
+"create_pin" = "Create a PIN";
+"confirm_pin" = "Confirm Your PIN";
+"welcome_back_lock" = "Welcome Back";
+"create_pin_desc" = "Create a 6-digit PIN to secure your account";
+"confirm_pin_desc" = "Re-enter your 6-digit PIN";
+"enter_pin_desc" = "Enter your PIN to continue";
+"incorrect_pin" = "Incorrect PIN. Try again.";
+"pins_dont_match" = "PINs don't match. Try again.";
+
+/* ======================== */
+/* ONBOARDING (full text)   */
+/* ======================== */
+"onboarding_title_1" = "Send Money\nBack Home";
+"onboarding_desc_1" = "Transfer money to Ethiopia from anywhere in the world. Fast, secure, and at the best exchange rates.";
+"onboarding_title_2" = "Best Exchange\nRates Live";
+"onboarding_desc_2" = "Compare real-time exchange rates from all major Ethiopian banks. Choose the best rate for your transfer.";
+"onboarding_title_3" = "Safe & Fully\nCompliant";
+"onboarding_desc_3" = "Licensed and regulated. Your transfers are protected with bank-level security and full regulatory compliance.";
+"onboarding_title_4" = "Instant\nDelivery";
+"onboarding_desc_4" = "Recipients receive funds directly to their bank accounts within minutes. Track every transfer in real-time.";
+
+/* ======================== */
+/* HOME                     */
+/* ======================== */
+"quick_actions_header" = "QUICK ACTIONS";
+"recent_transfers_header" = "RECENT TRANSFERS";
+
+/* ======================== */
+/* SEND MONEY               */
+/* ======================== */
+"you_send_header" = "YOU SEND";
+"recipient_gets_header" = "RECIPIENT GETS";
+"total_you_pay" = "Total you pay";
+"select_deposit_bank" = "Select where the money should be deposited";
+"enter_recipient_info" = "Enter the recipient's bank account information";
+"required_by_regulations" = "Required by international regulations";
+"recipient_full_name" = "Recipient Full Name";
+"bank_account_number" = "Bank Account Number";
+"phone_optional" = "Phone Number (optional)";
+"compliance_limits" = "Daily $10,000 • Monthly $50,000";
+"fincen_nbe_regulated" = "FinCEN & NBE regulated";
+"transfer_compliance_notice" = "This transfer is monitored for compliance with AML/CFT regulations per FinCEN and NBE requirements. OFAC screening applied.";
+"view_receipt" = "View Receipt";
+"transfer_failed" = "Transfer Failed";
+"best_badge" = "BEST";
+"rate_prefix" = "Rate:";
+
+/* ======================== */
+/* EXCHANGE RATES           */
+/* ======================== */
+"sort_best_rate" = "Best Rate";
+"sort_az" = "A-Z";
+"just_now" = "just now";
+"minutes_ago" = "%dm ago";
+"hours_ago" = "%dh ago";
+"demo_rates" = "Demo rates";
+"updated" = "Updated %@";
+
+/* ======================== */
+/* TRANSACTION HISTORY      */
+/* ======================== */
+"transaction_history" = "Transaction History";
+"this_month" = "This Month";
+"total_sent" = "Total Sent";
+"filter_all" = "All";
+"filter_completed" = "Completed";
+"filter_processing" = "Processing";
+"filter_failed" = "Failed";
+"no_transactions" = "No transactions found";
+"transfers_appear_here" = "Your transfers will appear here";
+
+/* Transaction Detail */
+"amount_sent" = "AMOUNT SENT";
+"recipient_receives" = "RECIPIENT RECEIVES";
+"bank_label" = "Bank";
+"account_label" = "Account";
+"fee_label" = "Fee";
+"total_charged_label" = "Total Charged";
+"purpose_label" = "Purpose";
+"date_label" = "Date";
+
+/* ======================== */
+/* TRANSFER RECEIPT         */
+/* ======================== */
+"receipt" = "Receipt";
+"transfer_receipt" = "TRANSFER RECEIPT";
+"share_receipt" = "Share Receipt";
+"save_as_image" = "Save as Image";
+"thank_you_airx" = "Thank you for using AirX";
+"reference_label" = "Reference";
+"recipient_label" = "Recipient";
+"support_email" = "support@airx.app";
+
+/* ======================== */
+/* KYC VERIFICATION         */
+/* ======================== */
+"choose_document_desc" = "Choose a valid government-issued ID for verification";
+"scan_front_side" = "Scan Front Side";
+"scan_back_side" = "Scan Back Side";
+"selfie_desc" = "We need to verify your face matches your document";
+"review_docs_desc" = "Make sure all images are clear and readable";
+"gallery" = "Gallery";
+"camera" = "Camera";
+"take_selfie_btn" = "Take Selfie";
+"front_back_required" = "Front & back required";
+"front_only" = "Front side only";
+"good_photo_tips" = "Tips for a good photo:";
+"tip_flat_surface" = "Place document on a flat, dark surface";
+"tip_corners_visible" = "Ensure all four corners are visible";
+"tip_no_glare" = "Avoid glare and shadows";
+"tip_text_readable" = "Make sure text is clearly readable";
+"tip_face_camera" = "Face the camera directly";
+"tip_good_lighting" = "Ensure good lighting on your face";
+"tip_remove_glasses" = "Remove sunglasses or hats";
+"tip_neutral_expression" = "Keep a neutral expression";
+"status_pending_review" = "Status: Pending Review";
+"verification_notify" = "We're reviewing your documents. This typically takes 1-2 business days. We'll notify you once verified.";
+"tap_to_capture" = "Tap to capture";
+"not_captured" = "Not captured";
+"kyc_compliance_notice" = "Your identity is verified securely in compliance with FinCEN, OFAC, and AML/KYC regulations. Your documents are encrypted end-to-end.";
+
+/* ======================== */
+/* RECIPIENTS               */
+/* ======================== */
+"favorites" = "Favorites";
+"add_new" = "Add New";
+"all_recipients" = "All Recipients";
+"no_recipients" = "No Recipients Yet";
+"no_recipients_desc" = "Add your first recipient to start sending money to Ethiopia";
+"add_recipient" = "Add Recipient";
+"edit_recipient" = "Edit Recipient";
+"no_results" = "No Results";
+"account_number" = "Account Number";
+"phone_optional_short" = "Phone (optional)";
+"search_recipients" = "Search recipients...";
+"edit" = "Edit";
+"delete" = "Delete";
+"add_to_favorites" = "Add to Favorites";
+"remove_from_favorites" = "Remove from Favorites";
+
+/* ======================== */
+/* PROFILE EXTRAS           */
+/* ======================== */
+"not_verified" = "Not Verified";
+"verified" = "Verified";
+"enable_2fa" = "Enable 2FA";
+"sms_method" = "SMS";
+"email_method" = "Email";
+"authenticator_method" = "Authenticator App";
+"current_password" = "Current Password";
+"new_password" = "New Password";
+"update_password" = "Update Password";
+"weekly_report" = "Weekly Report";
+"add_payment_method" = "Add Payment Method";
+"per_transaction" = "Per Transaction";
+"weekly_limit" = "Weekly";
+"upgrade_notice" = "Verify your identity to increase limits";
+"sign_out_all" = "Sign Out All Other Sessions";
+"share_invite" = "Share Invite Link";
+"invited" = "Invited";
+"joined" = "Joined";
+"earned" = "Earned";
+"sending_from" = "Sending From";
+"sending_to" = "Sending To";
+"your_country" = "Your Country";
+"receive_country" = "Receive Country";
+"locked_destination" = "Ethiopia is currently the only destination";
+"save_changes" = "Save Changes";

@@ -8,8 +8,6 @@
 import SwiftUI
 
 struct SplashView: View {
-    @State private var logoScale: CGFloat = 0.84
-    @State private var logoOpacity: Double = 0
     @State private var bottomOpacity: Double = 0
     @State private var orbOffset1 = CGSize(width: -110, height: -210)
     @State private var orbOffset2 = CGSize(width: 130, height: 150)
@@ -33,11 +31,10 @@ struct SplashView: View {
                 Spacer()
 
                 AirXLogoView(
-                    width: 320,
-                    caption: "GLOBAL TRANSFERS, REFINED"
+                    width: 300,
+                    caption: "GLOBAL TRANSFERS, REFINED",
+                    showsGlassPlate: false
                 )
-                .scaleEffect(logoScale)
-                .opacity(logoOpacity)
 
                 Spacer()
 
@@ -99,11 +96,6 @@ struct SplashView: View {
             orbOffset1 = CGSize(width: 90, height: -120)
             orbOffset2 = CGSize(width: -90, height: 70)
             orbOffset3 = CGSize(width: 60, height: -40)
-        }
-
-        withAnimation(.spring(response: 0.95, dampingFraction: 0.8).delay(0.15)) {
-            logoScale = 1
-            logoOpacity = 1
         }
 
         withAnimation(.easeIn(duration: 0.5).delay(1.0)) {

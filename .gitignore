@@ -1,0 +1,36 @@
+# Xcode
+DerivedData/
+build/
+*.xcuserdata
+*.xcworkspacedata
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+Packages/
+Package.pins
+Package.resolved
+*.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/
+
+# CocoaPods (if used later)
+Pods/
+
+# macOS
+.DS_Store
+*.swp
+*~
+.fseventsd
+.Spotlight-V100
+.Trashes
+
+# Secrets (never commit these)
+.env
+*.pem
+*.p12
+*.mobileprovision

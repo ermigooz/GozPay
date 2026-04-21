@@ -387,6 +387,10 @@ struct TransactionDetailView: View {
     let transaction: Transaction
     @State private var showReceipt = false
     
+    private var sendCurrencySymbol: String {
+        SendingCountry.supportedCountries.first(where: { $0.currencyCode == transaction.sendCurrency })?.currencySymbol ?? "$"
+    }
+    
     var body: some View {
         NavigationStack {
             ZStack {
@@ -437,7 +441,7 @@ struct TransactionDetailView: View {
                                 .font(.system(size: 10, weight: .bold, design: .rounded))
                                 .tracking(2)
                                 .foregroundColor(GozColors.gray)
-                            Text("$\(String(format: "%.2f", transaction.sendAmount))")
+                            Text("\(sendCurrencySymbol)\(String(format: "%.2f", transaction.sendAmount))")
                                 .font(.system(size: 36, weight: .bold, design: .monospaced))
                                 .foregroundColor(GozColors.dark)
                             
@@ -467,9 +471,9 @@ struct TransactionDetailView: View {
                             LightDetailRow(label: "Recipient", value: transaction.recipientName)
                             LightDetailRow(label: "Bank", value: transaction.recipientBank)
                             LightDetailRow(label: "Account", value: transaction.recipientAccount)
-                            LightDetailRow(label: "Exchange Rate", value: "1 USD = \(String(format: "%.2f", transaction.exchangeRate)) ETB")
-                            LightDetailRow(label: "Fee", value: "$\(String(format: "%.2f", transaction.fee))")
-                            LightDetailRow(label: "Total Charged", value: "$\(String(format: "%.2f", transaction.totalAmount))")
+                            LightDetailRow(label: "Exchange Rate", value: "1 \(transaction.sendCurrency) = \(String(format: "%.2f", transaction.exchangeRate)) ETB")
+                            LightDetailRow(label: "Fee", value: "\(sendCurrencySymbol)\(String(format: "%.2f", transaction.fee))")
+                            LightDetailRow(label: "Total Charged", value: "\(sendCurrencySymbol)\(String(format: "%.2f", transaction.totalAmount))")
                             LightDetailRow(label: "Purpose", value: transaction.purpose.displayName)
                             LightDetailRow(label: "Date", value: formatDateTime(transaction.createdAt))
                         }

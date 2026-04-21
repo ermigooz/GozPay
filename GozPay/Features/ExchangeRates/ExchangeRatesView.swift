@@ -8,6 +8,7 @@
 import SwiftUI
 
 struct ExchangeRatesView: View {
+    @Environment(AppStateManager.self) private var appState
     @State private var ratesService = RatesService.shared
     @State private var sortOrder: SortOrder = .bestRate
     @State private var selectedCurrency: String = "USD"
@@ -15,6 +16,16 @@ struct ExchangeRatesView: View {
     @State private var showCurrencyPicker = false
     @State private var pulseScale: CGFloat = 1.0
     @State private var autoRefreshTimer: Timer?
+    
+    /// Map a currency code to its country code for flag display
+    private func countryCode(for currency: String) -> String {
+        SendingCountry.supportedCountries.first(where: { $0.currencyCode == currency })?.code ?? appState.selectedCountryCode
+    }
+    
+    /// Get the currency symbol for the selected currency
+    private var currencySymbol: String {
+        SendingCountry.supportedCountries.first(where: { $0.currencyCode == selectedCurrency })?.currencySymbol ?? "$"
+    }
     
     enum SortOrder: String, CaseIterable {
         case bestRate = "Best Rate"
@@ -68,6 +79,7 @@ struct ExchangeRatesView: View {
                                 LightBankRateCard(
                                     bank: bank,
                                     sendAmount: amountValue,
+                                    sendCurrency: selectedCurrency,
                                     rank: index + 1,
                                     isBestRate: index == 0 && sortOrder == .bestRate
                                 )
@@ -88,6 +100,7 @@ struct ExchangeRatesView: View {
                 await ratesService.fetchRates(baseCurrency: selectedCurrency)
             }
             .onAppear {
+                selectedCurrency = appState.selectedCurrencyCode
                 withAnimation(.easeInOut(duration: 1.5).repeatForever(autoreverses: true)) {
                     pulseScale = 1.2
                 }
@@ -102,6 +115,11 @@ struct ExchangeRatesView: View {
                 autoRefreshTimer?.invalidate()
                 autoRefreshTimer = nil
             }
+            .onChange(of: selectedCurrency) {
+                Task {
+                    await ratesService.fetchRates(baseCurrency: selectedCurrency, forceRefresh: true)
+                }
+            }
             .toolbar {
                 ToolbarItem(placement: .confirmationAction) {
                     Button {
@@ -114,6 +132,9 @@ struct ExchangeRatesView: View {
                             .animation(ratesService.isLoading ? .linear(duration: 1).repeatForever(autoreverses: false) : .default, value: ratesService.isLoading)
                     }
                 }
+            }
+            .sheet(isPresented: $showCurrencyPicker) {
+                CurrencyPickerSheet(selectedCurrency: $selectedCurrency)
             }
         }
     }
@@ -146,7 +167,7 @@ struct ExchangeRatesView: View {
                         .foregroundColor(.white.opacity(0.85))
                     
                     HStack(spacing: 8) {
-                        Text("$")
+                        Text(currencySymbol)
                             .font(.system(size: 32, weight: .bold, design: .rounded))
                             .foregroundColor(.white)
                         
@@ -166,7 +187,7 @@ struct ExchangeRatesView: View {
                         showCurrencyPicker = true
                     } label: {
                         HStack(spacing: 6) {
-                            FlagImage("US", size: 22)
+                            FlagImage(countryCode(for: selectedCurrency), size: 22)
                             Text(selectedCurrency)
                                 .font(.system(size: 13, weight: .semibold, design: .rounded))
                                 .foregroundColor(.white)
@@ -259,6 +280,7 @@ struct ExchangeRatesView: View {
 struct LightBankRateCard: View {
     let bank: EthiopianBank
     let sendAmount: Double
+    var sendCurrency: String = "USD"
     let rank: Int
     let isBestRate: Bool
     
@@ -318,7 +340,7 @@ struct LightBankRateCard: View {
                     Text(bank.shortName)
                         .font(.system(size: 14, weight: .semibold, design: .rounded))
                         .foregroundColor(GozColors.dark)
-                    Text("1 USD = \(String(format: "%.2f", bank.sellRate)) ETB")
+                    Text("1 \(sendCurrency) = \(String(format: "%.2f", bank.sellRate)) ETB")
                         .font(.system(size: 12, weight: .regular, design: .rounded))
                         .foregroundColor(GozColors.gray)
                 }
@@ -381,6 +403,153 @@ struct LightBankRateCard: View {
     }
 }
 
+// MARK: - Currency Picker Sheet
+struct CurrencyPickerSheet: View {
+    @Binding var selectedCurrency: String
+    @Environment(\.dismiss) private var dismiss
+    @State private var searchText: String = ""
+    
+    private var regions: [String] {
+        let allRegions = SendingCountry.supportedCountries.map(\.region)
+        return Array(Set(allRegions)).sorted()
+    }
+    
+    private func countries(for region: String) -> [SendingCountry] {
+        let filtered = SendingCountry.supportedCountries.filter { $0.region == region }
+        if searchText.isEmpty { return filtered }
+        return filtered.filter {
+            $0.name.localizedCaseInsensitiveContains(searchText) ||
+            $0.currencyCode.localizedCaseInsensitiveContains(searchText)
+        }
+    }
+    
+    private var hasResults: Bool {
+        regions.contains { !countries(for: $0).isEmpty }
+    }
+    
+    var body: some View {
+        NavigationStack {
+            ZStack {
+                Color(hex: "F8F7FF").ignoresSafeArea()
+                
+                if !hasResults {
+                    VStack(spacing: 12) {
+                        Image(systemName: "magnifyingglass")
+                            .font(.system(size: 32, weight: .light))
+                            .foregroundColor(GozColors.grayLight)
+                        Text("No currencies found")
+                            .font(.system(size: 15, weight: .medium, design: .rounded))
+                            .foregroundColor(GozColors.gray)
+                    }
+                } else {
+                    ScrollView(showsIndicators: false) {
+                        LazyVStack(spacing: 20, pinnedViews: .sectionHeaders) {
+                            ForEach(regions, id: \.self) { region in
+                                let regionCountries = countries(for: region)
+                                if !regionCountries.isEmpty {
+                                    Section {
+                                        VStack(spacing: 0) {
+                                            ForEach(regionCountries) { country in
+                                                CurrencyRow(
+                                                    country: country,
+                                                    isSelected: selectedCurrency == country.currencyCode
+                                                ) {
+                                                    selectedCurrency = country.currencyCode
+                                                    dismiss()
+                                                }
+                                                
+                                                if country.id != regionCountries.last?.id {
+                                                    Divider()
+                                                        .padding(.leading, 62)
+                                                }
+                                            }
+                                        }
+                                        .background(
+                                            RoundedRectangle(cornerRadius: GozShapes.radiusLarge)
+                                                .fill(Color.white)
+                                                .shadow(color: GozColors.primaryPurple.opacity(0.06), radius: 10, y: 4)
+                                        )
+                                        .overlay(
+                                            RoundedRectangle(cornerRadius: GozShapes.radiusLarge)
+                                                .stroke(GozColors.border.opacity(0.3), lineWidth: 0.5)
+                                        )
+                                        .padding(.horizontal, 20)
+                                    } header: {
+                                        HStack {
+                                            Text(region.uppercased())
+                                                .font(.system(size: 12, weight: .bold, design: .rounded))
+                                                .tracking(1.5)
+                                                .foregroundColor(GozColors.gray)
+                                            Spacer()
+                                        }
+                                        .padding(.horizontal, 24)
+                                        .padding(.vertical, 8)
+                                        .background(Color(hex: "F8F7FF"))
+                                    }
+                                }
+                            }
+                        }
+                        .padding(.top, 8)
+                        .padding(.bottom, 40)
+                    }
+                }
+            }
+            .navigationTitle("Select Currency")
+            .inlineNavigationBar()
+            .searchable(text: $searchText, prompt: "Search currency or country")
+            .toolbar {
+                ToolbarItem(placement: .cancellationAction) {
+                    Button("Cancel") {
+                        dismiss()
+                    }
+                    .foregroundColor(GozColors.primaryPurple)
+                }
+            }
+        }
+    }
+}
+
+// MARK: - Currency Row
+private struct CurrencyRow: View {
+    let country: SendingCountry
+    let isSelected: Bool
+    let onTap: () -> Void
+    
+    var body: some View {
+        Button(action: onTap) {
+            HStack(spacing: 14) {
+                FlagImage(country.code, size: 28)
+                
+                VStack(alignment: .leading, spacing: 2) {
+                    Text(country.currencyCode)
+                        .font(.system(size: 15, weight: .semibold, design: .rounded))
+                        .foregroundColor(GozColors.dark)
+                    Text(country.name)
+                        .font(.system(size: 12, weight: .regular, design: .rounded))
+                        .foregroundColor(GozColors.gray)
+                }
+                
+                Spacer()
+                
+                Text(country.currencySymbol)
+                    .font(.system(size: 15, weight: .medium, design: .rounded))
+                    .foregroundColor(GozColors.gray)
+                
+                if isSelected {
+                    Image(systemName: "checkmark.circle.fill")
+                        .font(.system(size: 20))
+                        .foregroundColor(GozColors.primaryPurple)
+                }
+            }
+            .padding(.horizontal, 16)
+            .padding(.vertical, 14)
+            .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+    }
+}
+
 #Preview {
     ExchangeRatesView()
+        .environment(AppStateManager())
 }

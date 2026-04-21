@@ -26,6 +26,7 @@ struct GozPayApp: App {
                 .environment(appStateManager)
                 .environment(localizationManager)
                 .environment(\.locale, localizationManager.locale)
+                .preferredColorScheme(.light)
                 .task {
                     guard !isRunningInPreviews else { return }
                     // Request push notification permission on launch

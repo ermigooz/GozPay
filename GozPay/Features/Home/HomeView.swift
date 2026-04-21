@@ -8,6 +8,7 @@
 import SwiftUI
 
 struct HomeView: View {
+    @Environment(AppStateManager.self) private var appState
     @State private var showNotifications = false
     @State private var showSendMoney = false
     @State private var showKYC = false
@@ -103,7 +104,7 @@ struct HomeView: View {
                     #if canImport(UIKit)
                     UIImpactFeedbackGenerator(style: .light).impactOccurred()
                     #endif
-                    await ratesService.fetchRates()
+                    await ratesService.fetchRates(baseCurrency: appState.selectedCurrencyCode)
                 }
             }
             .onAppear {
@@ -137,7 +138,7 @@ struct HomeView: View {
                 }
             }
             .task {
-                await ratesService.fetchRates()
+                await ratesService.fetchRates(baseCurrency: appState.selectedCurrencyCode)
                 withAnimation(.easeOut(duration: 0.3)) {
                     isLoading = false
                 }
@@ -228,7 +229,7 @@ struct HomeView: View {
                             .foregroundColor(.white.opacity(0.5))
                         
                         HStack(alignment: .firstTextBaseline, spacing: 6) {
-                            Text("1 USD")
+                            Text("1 \(appState.selectedCurrencyCode)")
                                 .font(.system(size: 14, weight: .medium, design: .rounded))
                                 .foregroundColor(.white.opacity(0.7))
                             Image(systemName: "arrow.right")
@@ -549,4 +550,5 @@ struct LightTransactionRow: View {
 
 #Preview {
     HomeView(user: AppStateManager.demoUser, onSwitchTab: { _ in })
+        .environment(AppStateManager())
 }

@@ -9,6 +9,7 @@ import SwiftUI
 
 struct SendMoneyView: View {
     @Environment(\.dismiss) private var dismiss
+    @Environment(AppStateManager.self) private var appState
     @State private var currentStep = 0
     @State private var sendAmount = ""
     @State private var selectedBank: EthiopianBank?
@@ -159,14 +160,11 @@ struct SendMoneyView: View {
             VStack(spacing: 16) {
                 HStack {
                     HStack(spacing: 8) {
-                        Image("flag_us")
-                            .resizable()
-                            .scaledToFill()
-                            .frame(width: 28, height: 28)
+                        FlagImage(appState.selectedCountryCode, size: 28)
                             .clipShape(Circle())
                             .overlay(Circle().stroke(Color.white.opacity(0.5), lineWidth: 1))
                         
-                        Text("USD")
+                        Text(appState.selectedCurrencyCode)
                             .font(.system(size: 13, weight: .bold, design: .rounded))
                             .foregroundColor(.white.opacity(0.8))
                     }
@@ -184,7 +182,7 @@ struct SendMoneyView: View {
                 
                 // Amount input
                 HStack(alignment: .firstTextBaseline, spacing: 2) {
-                    Text("$")
+                    Text(appState.selectedCurrencySymbol)
                         .font(.system(size: 28, weight: .bold, design: .rounded))
                         .foregroundColor(.white.opacity(0.7))
                     
@@ -292,10 +290,7 @@ struct SendMoneyView: View {
                     Spacer()
                     
                     HStack(spacing: 8) {
-                        Image("flag_et")
-                            .resizable()
-                            .scaledToFill()
-                            .frame(width: 28, height: 28)
+                        FlagImage("ET", size: 28)
                             .clipShape(Circle())
                             .overlay(Circle().stroke(GozColors.border, lineWidth: 0.5))
                         
@@ -329,7 +324,7 @@ struct SendMoneyView: View {
                     Circle()
                         .fill(GozColors.success)
                         .frame(width: 6, height: 6)
-                    Text("1 USD = \(String(format: "%.2f", selectedBank?.sellRate ?? 130.0)) ETB")
+                    Text("1 \(appState.selectedCurrencyCode) = \(String(format: "%.2f", selectedBank?.sellRate ?? 130.0)) ETB")
                         .font(.system(size: 12, weight: .semibold, design: .rounded))
                         .foregroundColor(GozColors.gray)
                     
@@ -368,7 +363,7 @@ struct SendMoneyView: View {
                             sendAmount = "\(amount)"
                         }
                     } label: {
-                        Text("$\(amount)")
+                        Text("\(appState.selectedCurrencySymbol)\(amount)")
                             .font(.system(size: 14, weight: .bold, design: .rounded))
                             .foregroundColor(isSelected ? .white : GozColors.primaryPurple)
                             .padding(.horizontal, 18)
@@ -414,7 +409,7 @@ struct SendMoneyView: View {
                             .foregroundColor(GozColors.gray)
                     }
                     Spacer()
-                    Text("$\(String(format: "%.2f", fee))")
+                    Text("\(appState.selectedCurrencySymbol)\(String(format: "%.2f", fee))")
                         .font(.system(size: 14, weight: .bold, design: .monospaced))
                         .foregroundColor(GozColors.dark)
                 }
@@ -466,7 +461,7 @@ struct SendMoneyView: View {
                             .foregroundColor(GozColors.dark)
                     }
                     Spacer()
-                    Text("$\(String(format: "%.2f", totalCost))")
+                    Text("\(appState.selectedCurrencySymbol)\(String(format: "%.2f", totalCost))")
                         .font(.system(size: 16, weight: .black, design: .monospaced))
                         .foregroundStyle(
                             LinearGradient(
@@ -541,6 +536,7 @@ struct SendMoneyView: View {
                 LightBankSelectionCard(
                     bank: bank,
                     sendAmount: sendAmountValue,
+                    sendCurrency: appState.selectedCurrencyCode,
                     isSelected: selectedBank?.id == bank.id,
                     isBestRate: index == 0
                 ) {
@@ -662,10 +658,10 @@ struct SendMoneyView: View {
                         .font(.system(size: 10, weight: .bold, design: .rounded))
                         .tracking(2)
                         .foregroundColor(GozColors.gray)
-                    Text("$\(String(format: "%.2f", sendAmountValue))")
+                    Text("\(appState.selectedCurrencySymbol)\(String(format: "%.2f", sendAmountValue))")
                         .font(.system(size: 36, weight: .bold, design: .monospaced))
                         .foregroundColor(GozColors.dark)
-                    Text("USD")
+                    Text(appState.selectedCurrencyCode)
                         .font(.system(size: 13, weight: .medium, design: .rounded))
                         .foregroundColor(GozColors.gray)
                 }
@@ -709,11 +705,11 @@ struct SendMoneyView: View {
                 LightReviewRow(label: "Recipient", value: recipientName)
                 LightReviewRow(label: "Bank", value: selectedBank?.name ?? "")
                 LightReviewRow(label: "Account", value: recipientAccount)
-                LightReviewRow(label: "Exchange Rate", value: "1 USD = \(String(format: "%.2f", selectedBank?.sellRate ?? 0)) ETB")
-                LightReviewRow(label: "Fee", value: "$\(String(format: "%.2f", fee))")
+                LightReviewRow(label: "Exchange Rate", value: "1 \(appState.selectedCurrencyCode) = \(String(format: "%.2f", selectedBank?.sellRate ?? 0)) ETB")
+                LightReviewRow(label: "Fee", value: "\(appState.selectedCurrencySymbol)\(String(format: "%.2f", fee))")
                 LightReviewRow(label: "Purpose", value: selectedPurpose?.displayName ?? "")
                 Rectangle().fill(GozColors.border).frame(height: 0.5)
-                LightReviewRow(label: "Total Charged", value: "$\(String(format: "%.2f", totalCost))", isHighlighted: true)
+                LightReviewRow(label: "Total Charged", value: "\(appState.selectedCurrencySymbol)\(String(format: "%.2f", totalCost))", isHighlighted: true)
             }
             .padding(20)
             .background(
@@ -907,7 +903,7 @@ struct SendMoneyView: View {
             recipientBank: selectedBank?.name ?? "",
             recipientAccount: recipientAccount,
             sendAmount: sendAmountValue,
-            sendCurrency: "USD",
+            sendCurrency: appState.selectedCurrencyCode,
             receiveAmount: receiveAmount,
             receiveCurrency: "ETB",
             exchangeRate: selectedBank?.sellRate ?? 130.0,
@@ -993,7 +989,7 @@ struct SendMoneyView: View {
             do {
                 let response = try await transferService.createTransfer(
                     sendAmount: sendAmountValue,
-                    sendCurrency: "USD",
+                    sendCurrency: appState.selectedCurrencyCode,
                     recipientBankId: selectedBank?.id ?? "",
                     recipientName: recipientName,
                     recipientAccountNumber: recipientAccount,
@@ -1030,7 +1026,7 @@ struct SendMoneyView: View {
             do {
                 estimate = try await transferService.getEstimate(
                     sendAmount: sendAmountValue,
-                    sendCurrency: "USD",
+                    sendCurrency: appState.selectedCurrencyCode,
                     recipientBankId: bank.id
                 )
             } catch {
@@ -1108,6 +1104,7 @@ struct LightReviewRow: View {
 struct LightBankSelectionCard: View {
     let bank: EthiopianBank
     let sendAmount: Double
+    var sendCurrency: String = "USD"
     let isSelected: Bool
     let isBestRate: Bool
     let action: () -> Void
@@ -1146,7 +1143,7 @@ struct LightBankSelectionCard: View {
                                 .background(Capsule().fill(GozColors.success))
                         }
                     }
-                    Text("Rate: 1 USD = \(String(format: "%.2f", bank.sellRate)) ETB")
+                    Text("Rate: 1 \(sendCurrency) = \(String(format: "%.2f", bank.sellRate)) ETB")
                         .font(.system(size: 12, weight: .regular, design: .rounded))
                         .foregroundColor(GozColors.gray)
                 }
@@ -1199,4 +1196,5 @@ struct LightBankSelectionCard: View {
 
 #Preview {
     SendMoneyView()
+        .environment(AppStateManager())
 }

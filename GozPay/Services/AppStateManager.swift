@@ -16,6 +16,27 @@ class AppStateManager {
     var isLocked: Bool = false
     var needsPINSetup: Bool = false
     
+    // MARK: - User Country & Currency Preference
+    
+    /// The user's selected sending country code (ISO 2-letter, e.g. "US")
+    var selectedCountryCode: String {
+        didSet {
+            UserDefaults.standard.set(selectedCountryCode, forKey: "selectedCountryCode")
+        }
+    }
+    
+    /// The resolved SendingCountry model for the current selection
+    var selectedCountry: SendingCountry {
+        SendingCountry.supportedCountries.first(where: { $0.code == selectedCountryCode })
+            ?? SendingCountry.supportedCountries[0]
+    }
+    
+    /// Convenience: the user's selected currency code (e.g. "USD")
+    var selectedCurrencyCode: String { selectedCountry.currencyCode }
+    
+    /// Convenience: the user's selected currency symbol (e.g. "$")
+    var selectedCurrencySymbol: String { selectedCountry.currencySymbol }
+    
     private let keychain = KeychainService.shared
     
     /// Session timeout: auto-lock after this many seconds of inactivity
@@ -25,6 +46,7 @@ class AppStateManager {
     init() {
         self.isOnboardingComplete = UserDefaults.standard.bool(forKey: "hasCompletedOnboarding")
         self.isAuthenticated = UserDefaults.standard.bool(forKey: "isAuthenticated")
+        self.selectedCountryCode = UserDefaults.standard.string(forKey: "selectedCountryCode") ?? "US"
     }
     
     func completeSplash() {
